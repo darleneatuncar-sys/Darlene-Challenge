@@ -1,0 +1,1 @@
+.sound-toggle{position:fixed;z-index:10;top:12px;right:12px;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid #494454;background:#2f2540e8;color:#ebdcff;backdrop-filter:blur(12px)}.sound-toggle:hover{background:#3e3450}.sound-toggle:focus-visible{outline:2px solid #e8c35b;outline-offset:3px}
